@@ -1,0 +1,56 @@
+name: SelyuXSmpCore
+version: 1.1.0
+main: com.selyux.smpcore.SelyuXSmpCore
+api-version: '1.21.11'
+author: SelyuX
+description: Core SMP plugin with economy, homes, TPA, spawn and inventory menus.
+commands:
+  selyu:
+    description: Main SelyuXSmpCore command
+    usage: /selyu [help|reload|license]
+    aliases: [selyuxsmpcore]
+  balance:
+    description: Check your balance
+    aliases: [bal, money]
+  pay:
+    description: Pay another player
+    usage: /pay <player> <amount>
+  tpa:
+    description: Request to teleport to a player
+    usage: /tpa <player>
+  tpaccept:
+    description: Accept a teleport request
+  home:
+    description: Teleport to a home
+    usage: /home [name]
+  sethome:
+    description: Set a home
+    usage: /sethome [name]
+  delhome:
+    description: Delete a home
+    usage: /delhome [name]
+  spawn:
+    description: Teleport to server spawn
+  shop:
+    description: Open the SelyuX shop menu
+  ah:
+    description: Open the Auction House
+    aliases: [auction, auctionhouse]
+  friend:
+    description: Manage friends
+  team:
+    description: Manage teams
+  shards:
+    description: View or manage shards
+  crate:
+    description: Open a shard crate
+permissions:
+  selyux.admin:
+    default: op
+  selyux.homes.multiple:
+    default: false
+
+  selyux.auction:
+    default: true
+  selyux.social:
+    default: true

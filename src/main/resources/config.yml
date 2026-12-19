@@ -1,0 +1,47 @@
+prefix: '&8[&#32C8FFSelyuX&8] '
+economy:
+  starting-balance: 100.0
+  currency-singular: 'Dollar'
+  currency-plural: 'Dollars'
+homes:
+  default-limit: 2
+  admin-limit: 20
+tpa:
+  timeout-seconds: 60
+  warmup-seconds: 3
+spawn:
+  # Set by /selyu setspawn
+  location: null
+shop:
+  categories:
+    blocks:
+      title: '&aBlocks'
+      icon: GRASS_BLOCK
+      items:
+        stone:
+          material: STONE
+          name: '&fStone x16'
+          amount: 16
+          price: 20.0
+        oak_log:
+          material: OAK_LOG
+          name: '&6Oak Log x16'
+          amount: 16
+          price: 40.0
+    food:
+      title: '&cFood'
+      icon: COOKED_BEEF
+      items:
+        steak:
+          material: COOKED_BEEF
+          name: '&cSteak x8'
+          amount: 8
+          price: 32.0
+        golden_carrot:
+          material: GOLDEN_CARROT
+          name: '&6Golden Carrot x8'
+          amount: 8
+          price: 80.0
+messages:
+  no-permission: '&cYou do not have permission.'
+  player-only: '&cThis command can only be used in-game.'
